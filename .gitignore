@@ -1,0 +1,11 @@
+# delivery outputs and media never belong in the repo
+delivery/
+*.mov
+*.mp4
+*.mxf
+*.wav
+*.aif
+*.aiff
+
+# os cruft
+.DS_Store
